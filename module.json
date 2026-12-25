@@ -1,0 +1,11 @@
+{
+    "name": "Tourism",
+    "alias": "tourism",
+    "description": "Tourism \u2014 a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Tourism\\Providers\\TourismTemplateServiceProvider"
+    ],
+    "files": []
+}

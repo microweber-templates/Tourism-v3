@@ -1,0 +1,96 @@
+/* =============================================================================
+   Tourism template — identity CSS (scoped under body.Tourism).
+   Ported from the legacy Tourism template's assets/css/custom.css, keeping only
+   the genuine template-level helpers (layout/footer/scroll-top). The palette and
+   typography live in ../design-styles/design-vars.css; the Bootstrap 5 grid and
+   module skins come from Base (mw-framework + Base's own CSS), so only the
+   template's own identity rules are reproduced here.
+   ============================================================================= */
+
+body.Tourism {
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+}
+
+/* Home content container keeps a sensible minimum while the demo loads */
+body.Tourism .edit.main-content {
+    min-height: 200px;
+}
+
+/* Hero / image "cube" wrapper used by header & gallery skins */
+body.Tourism .cube-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.Tourism .cube-wrapper img {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+}
+
+@media (min-width: 500px) {
+    body.Tourism .cube-wrapper {
+        margin-bottom: 15px;
+    }
+}
+
+/* Footer skins (ported from legacy custom.css "Footers Big Template") */
+body.Tourism .footer-skin-default ul li a {
+    color: #2B2B2B;
+    padding: 20px 0;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+body.Tourism .footer-skin-link ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+    list-style-type: none;
+}
+
+body.Tourism .footer-skin-link ul li a {
+    padding: 0 10px !important;
+    color: #919191 !important;
+}
+
+body.Tourism .footer_skin ul {
+    display: flex !important;
+    justify-content: center !important;
+    margin-bottom: 0 !important;
+    list-style-type: none;
+}
+
+body.Tourism .footer_skin ul li a {
+    padding: 0 10px !important;
+}
+
+/* Scroll-to-top button (legacy footer.php #to-top) */
+body.Tourism #to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1030;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sticky navigation hook used by the legacy header */
+body.Tourism .mw-header-sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
